@@ -2,7 +2,7 @@
 
 # Taar Explorer
 
-**An interactive web app that stimulates the web with an image, surfacing everything it evokes.**
+**Taar Explorer is what I expected to get when doing a web search with an image. Instead of just a list of similar images, Taar explorer provides a description of the style of the image, a list of creators with similar style; movies, series, books where we can find a comparable aesthetic; historical, scientific facts and every topics that the image can evoke and more. Already available on web and ready to reinvent visual web search.**
 
 [![Live Demo](https://img.shields.io/badge/demo-taar--explorer.onrender.com-yellow)](https://taar-explorer.onrender.com)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
