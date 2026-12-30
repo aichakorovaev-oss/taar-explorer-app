@@ -7,7 +7,7 @@
 [![Live Demo](https://img.shields.io/badge/demo-taar--explorer.onrender.com-yellow)](https://taar-explorer.onrender.com)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-<img src="assets/screenshot.png" alt="Taar Explorer — landing screen" width="720">
+<img src="assets/home-day.webp" alt="Taar Explorer — landing screen" width="720">
 
 </div>
 
